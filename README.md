@@ -1,7 +1,7 @@
 #  Projet : Gestion automatisée des utilisateurs Linux
 
 ##  Objectif
-Ce projet permet d’automatiser la gestion des utilisateurs et des groupes sous Linux à l’aide d’un script Bash avec interface graphique Zenity.
+Ce projet permet d’automatiser la gestion des utilisateurs et des groupes sous Linux à l’aide d’un script Bash avec interface graphique .
 
 ---
 
