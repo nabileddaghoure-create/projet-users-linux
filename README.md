@@ -11,6 +11,8 @@ Ce projet permet d’automatiser la gestion des utilisateurs et des groupes sous
 - Supprimer un utilisateur
 - Créer un groupe
 - Ajouter un utilisateur à un groupe
+- Supprimer un utilisateur d’un groupe
+- Voir les membres d’un groupe
 - Lister tous les utilisateurs du système
 - Vérification :
   - utilisateur existe déjà
